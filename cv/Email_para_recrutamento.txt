@@ -1,0 +1,56 @@
+Email pronto a copiar/colar — Costa Nova (recrutamento@costanova.com)
+======================================================================
+
+De:      António Manuel Francisco Marques <amfranciscomarques@gmail.com>
+Para:    recrutamento@costanova.com
+Assunto: Candidatura — Estágio IT / Integração de Sistemas e Dados | António Marques
+Anexo:   CV_Antonio_Marques_CostaNova.docx
+
+------------------------------------------------------------------------
+
+Exmos. Senhores,
+
+Vim por ISCAREERS (Universidade de Aveiro) e estou a candidatar-me ao estágio de
+IT / Integração de Sistemas e Dados. Sou finalista de Finanças no ISCA-UA (conclusão
+em janeiro de 2027) e trabalho há três anos em chão de fábrica na Polinter · Grupo
+Polisport — robótica, qualidade para clientes como a KTM e Husqvarna, e reporte de
+KPIs de produção. Foi lá que percebi que o trabalho que me interessa é exatamente
+o que esta função descreve: estar entre a produção e a tecnologia, perceber onde
+os dados não chegam e construir a peça que falta.
+
+No GitHub (github.com/amfranciscomarques-dot) mantenho um motor de consolidação
+financeira full-stack (Next.js/TypeScript/Prisma), onde modelei um esquema
+relacional para um grupo industrial, expus o motor via APIs REST e servi dashboards
+de reporting a várias equipas. É o mesmo padrão de arquitetura que uma integração
+ERP↔WMS↔Shopify/Amazon exige: dados persistidos, regras de negócio, e uma camada
+de apresentação que as pessoas realmente abrem. Acrescento um toolkit quantitativo
+em Python, type-checked e testado, e a base de programação e sistemas que trago da
+formação inicial em Engenharia Eletrotécnica e de Sistemas (UA, 2014–2017). Em
+SQL, Python, TypeScript e JavaScript trabalho à vontade; Node.js conheço pelo
+trabalho com Next.js e APIs REST, e aprendo depressa em produção.
+
+Não procuro o estágio para "aprender a programar" — procuro-o para aprender a
+integrar uma holding industrial real. Gosto do desafio que descrevem (IT + negócio,
+autonomia numa equipa pequena, transformação digital ativa) e a Vagos fica a uma
+viagem curta de Aveiro. Tenho disponibilidade imediata e estou aberto a regime
+curricular ou profissional, consoante o que faça sentido para o programa de
+estágios ISCAREERS e para a vossa equipa.
+
+Envio em anexo o CV adaptado a esta função. Posso deslocar-me a Vagos para uma
+entrevista quando vos for mais conveniente.
+
+Com os melhores cumprimentos,
+António Manuel Francisco Marques
+amfranciscomarques@gmail.com · +351 914 203 997
+linkedin.com/in/antoniomfm · github.com/amfranciscomarques-dot
+
+------------------------------------------------------------------------
+CHECKLIST ANTES DE ENVIAR (verificar e remover este bloco antes do envio):
+
+[ ] Confirmar com ISCA-UA se o regime é curricular (exige protocolo) ou profissional.
+[ ] Anexo: CV_Antonio_Marques_CostaNova.docx (gerado em 2026-07-08, 51 parágrafos).
+[ ] Substituir o email acima pelo enviado a partir do teu Gmail real (não este ficheiro).
+[ ] Não fazer "reply" ao email ISCAREERS — escrever email novo a recrutamento@costanova.com.
+[ ] Verificar ortografia no cliente de email antes de enviar (acentos, maiúsculas).
+[ ] NÃO mencionar Grestel em qualquer ponto (coerente com a versão pública no GitHub).
+======================================================================

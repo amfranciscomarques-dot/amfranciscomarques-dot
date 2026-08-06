@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<!--
+  CV consolidated — António Manuel Francisco Marques
+  Target: Operations · Data & Financial Analysis · Finance + Python
+  To generate PDF: open in browser -> Ctrl+P -> Save as PDF (A4, default margins).
+  Freely editable text. Bachelor's completion: expected January 2027.
+-->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CV — António Marques — Operations, Data & Financial Analysis</title>
+<style>
+  :root{
+    --ink:#1a2332;
+    --muted:#5a6675;
+    --accent:#1f4e79;
+    --rule:#d8dee6;
+    --bg:#ffffff;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{ -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+  body{
+    font-family:"Calibri","Segoe UI",Arial,sans-serif;
+    color:var(--ink);
+    background:#eef1f4;
+    line-height:1.42;
+    font-size:10.6pt;
+  }
+  .page{
+    max-width:210mm;
+    min-height:297mm;
+    margin:18px auto;
+    padding:20mm 18mm;
+    background:var(--bg);
+    box-shadow:0 2px 14px rgba(0,0,0,.12);
+  }
+  header{ border-bottom:2.5px solid var(--accent); padding-bottom:11px; margin-bottom:14px; }
+  h1{ font-size:24pt; font-weight:700; color:var(--accent); letter-spacing:.3px; line-height:1.1; }
+  .role{ font-size:11.5pt; color:var(--ink); font-weight:600; margin-top:3px; }
+  .contact{ font-size:9.4pt; color:var(--muted); margin-top:8px; }
+  .contact a{ color:var(--muted); text-decoration:none; }
+  .contact span{ white-space:nowrap; }
+  .sep{ color:var(--rule); margin:0 7px; }
+  section{ margin-top:15px; }
+  h2{
+    font-size:10.5pt; font-weight:700; color:var(--accent);
+    text-transform:uppercase; letter-spacing:1.2px;
+    border-bottom:1px solid var(--rule); padding-bottom:3px; margin-bottom:8px;
+  }
+  p.summary{ color:var(--ink); text-align:justify; }
+  .skills{ display:grid; grid-template-columns:155px 1fr; row-gap:5px; column-gap:10px; }
+  .skills dt{ font-weight:600; color:var(--ink); }
+  .skills dd{ color:var(--muted); }
+  .proj{ margin-bottom:11px; }
+  .proj:last-child{ margin-bottom:0; }
+  .proj-head{ display:flex; justify-content:space-between; align-items:baseline; gap:10px; }
+  .proj-title{ font-weight:700; color:var(--ink); font-size:10.8pt; }
+  .proj-link{ font-size:8.8pt; color:var(--accent); text-decoration:none; white-space:nowrap; }
+  .proj-tag{ font-size:9pt; color:var(--muted); font-style:italic; margin:1px 0 4px; }
+  ul{ list-style:none; padding-left:0; }
+  ul li{ position:relative; padding-left:14px; margin-bottom:2.5px; color:var(--ink); }
+  ul li::before{ content:"▸"; position:absolute; left:0; color:var(--accent); font-size:8pt; top:1.5px; }
+  .stack{ font-size:8.8pt; color:var(--muted); margin-top:3px; padding-left:14px; }
+  .entry{ margin-bottom:10px; }
+  .entry:last-child{ margin-bottom:0; }
+  .entry-head{ display:flex; justify-content:space-between; align-items:baseline; gap:10px; }
+  .entry-role{ font-weight:700; color:var(--ink); }
+  .entry-org{ color:var(--muted); }
+  .entry-date{ font-size:9pt; color:var(--muted); white-space:nowrap; }
+  .note{ font-size:9pt; color:var(--muted); margin-top:2px; }
+  @media print{
+    body{ background:#fff; font-size:10.3pt; }
+    .page{ margin:0; box-shadow:none; max-width:none; min-height:auto; padding:14mm 15mm; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header>
+    <h1>António Manuel Francisco Marques</h1>
+    <div class="role">Operations · Data &amp; Financial Analysis · Finance + Python</div>
+    <div class="contact">
+      <span><a href="mailto:amfranciscomarques@gmail.com">amfranciscomarques@gmail.com</a></span>
+      <span class="sep">|</span>
+      <span>+351 914 203 997</span>
+      <span class="sep">|</span>
+      <span>Aveiro, Portugal</span>
+      <span class="sep">|</span>
+      <span><a href="https://linkedin.com/in/antoniomfm">linkedin.com/in/antoniomfm</a></span>
+      <span class="sep">|</span>
+      <span><a href="https://github.com/amfranciscomarques-dot">github.com/amfranciscomarques-dot</a></span>
+    </div>
+  </header>
+
+  <section>
+    <h2>Profile</h2>
+    <p class="summary">
+      Final&#8209;year Finance student (ISCA&#8209;University of Aveiro, completion expected January 2027) with a hands&#8209;on
+      operations and data background built on the factory floor. At <strong>Polinter · Polisport Group</strong> I worked with
+      production lines, robotic cells, quality audits for automotive clients (KTM, Husqvarna, GASGAS) and the data
+      reporting used to drive optimisation and cost control — where reading numbers, root&#8209;cause analysis and
+      process improvement were part of the daily routine. I complement that with financial analysis, Excel/Power BI
+      modelling and Python (pandas, SQL). Open to roles in <strong>operations analysis, business/data analytics,
+      planning or finance with strong data exposure</strong> — in industry, retail, services or consulting — remote,
+      hybrid or on&#8209;site.
+    </p>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <dl class="skills">
+      <dt>Data &amp; Tools</dt>
+      <dd>Advanced Excel (pivot tables, Power Query, modelling) · Power BI · Python (pandas, numpy) · SQL / SQLite · PowerPoint</dd>
+      <dt>Operations &amp; Quality</dt>
+      <dd>Process analysis · quality audits · root&#8209;cause analysis (5 Whys, Ishikawa) · production KPI reporting · waste reduction · automotive customer standards</dd>
+      <dt>Finance &amp; Analysis</dt>
+      <dd>Cost accounting · budgeting · cost&#8209;benefit analysis · NPV / IRR · Portuguese corporate tax (IRC basics) · financial reporting</dd>
+      <dt>Development</dt>
+      <dd>Python · Git · automated testing (pytest) · applied AI basics · familiarity with SAP/MDynamics (learning)</dd>
+      <dt>Languages</dt>
+      <dd>Portuguese (native) · English (C1)</dd>
+      <dt>Soft skills</dt>
+      <dd>Autonomy · analytical rigour · resilience under pressure · efficiency orientation · team work on the shop floor</dd>
+    </dl>
+  </section>
+
+  <section>
+    <h2>Professional Experience</h2>
+
+    <div class="entry">
+      <div class="entry-head">
+        <span><span class="entry-role">Robotics &amp; Industrial Operations Technician</span> · <span class="entry-org">Polinter · Polisport Group</span></span>
+        <span class="entry-date">2024 – 2025</span>
+      </div>
+      <ul>
+        <li>Operation and basic programming of robotic cells on the production line; diagnosing and resolving downtime events.</li>
+        <li>Production data reporting (OEE, defect rates, cycle times) feeding optimisation and cost control.</li>
+        <li>Bridge between technical teams and production management; focus on protecting operational margins.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <span><span class="entry-role">Quality Control Operator</span> · <span class="entry-org">Polinter · Polisport Group</span></span>
+        <span class="entry-date">2022 – 2024</span>
+      </div>
+      <ul>
+        <li>Quality audits for automotive clients (KTM, Husqvarna, GASGAS); root&#8209;cause analysis of defects.</li>
+        <li>Pattern identification in defect data, contributing to material waste reduction.</li>
+        <li>Production data reporting feeding continuous improvement and cost control.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <span><span class="entry-role">Restaurant Staff (Outsourcing)</span> · <span class="entry-org">OXALÁ</span></span>
+        <span class="entry-date">2018 – 2022</span>
+      </div>
+      <ul>
+        <li>Service and order management under high pressure; team coordination and stress resilience.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Selected Projects</h2>
+
+    <div class="proj">
+      <div class="proj-head">
+        <span class="proj-title">Multi&#8209;Entity Financial Consolidation Model</span>
+        <a class="proj-link" href="https://github.com/amfranciscomarques-dot/finance-global-model">github.com/.../finance-global-model</a>
+      </div>
+      <div class="proj-tag">Full&#8209;stack consolidation and group reporting application</div>
+      <ul>
+        <li>Consolidation engine: trial balances → per&#8209;entity statements → intercompany eliminations → consolidated statements.</li>
+        <li>Portuguese corporate tax chain (IRC, surcharges, autonomous taxation) and investment appraisal (NPV, IRR).</li>
+        <li>Visual dashboard reporting with validation rules and automatic reconciliation.</li>
+      </ul>
+      <div class="stack">Next.js · TypeScript · Prisma / SQLite · tested pure financial functions</div>
+    </div>
+
+    <p class="note">Other projects (FX quant, option pricing, fixed income/ALM, Monte Carlo simulations) available on GitHub.</p>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+
+    <div class="entry">
+      <div class="entry-head">
+        <span><span class="entry-role">BSc in Finance</span> (Evening programme) · <span class="entry-org">ISCA – University of Aveiro</span></span>
+        <span class="entry-date">2022 – 2027</span>
+      </div>
+      <div class="note">Focus on cost accounting, financial analysis, taxation and quantitative methods. Self&#8209;funded working student. Conscious transition from Electronic and Systems Engineering (UA) to Finance. Expected completion: January 2027.</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <span><span class="entry-role">12th Grade — Sciences and Technologies</span> · <span class="entry-org">Agr. de Escolas do Búzio, Vale de Cambra</span></span>
+        <span class="entry-date">2013 – 2014</span>
+      </div>
+      <div class="note">Final average: 15/20 (English 17, Physics 17).</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Other Information</h2>
+    <ul>
+      <li>Driving licence Category B (own vehicle).</li>
+      <li>Availability: remote, hybrid or on-site; geographically mobile.</li>
+      <li>Technical portfolio: github.com/amfranciscomarques-dot</li>
+    </ul>
+  </section>
+
+</div>
+</body>
+</html>

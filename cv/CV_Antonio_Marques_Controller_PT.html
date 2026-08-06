@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<!--
+  CV consolidado — António Manuel Francisco Marques
+  Alvo: Controller / FP&A / Finanças Corporativas (PT, remoto/híbrido a médio prazo)
+  Para gerar PDF: abrir no browser -> Ctrl+P -> Guardar como PDF (A4, margens predefinidas).
+  Texto livremente editável. Conclusão da licenciatura: prevista para janeiro de 2027.
+-->
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CV — António Marques — Controlling & FP&A</title>
+<style>
+  :root{
+    --ink:#1a2332;
+    --muted:#5a6675;
+    --accent:#1f4e79;
+    --rule:#d8dee6;
+    --bg:#ffffff;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{ -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+  body{
+    font-family:"Calibri","Segoe UI",Arial,sans-serif;
+    color:var(--ink);
+    background:#eef1f4;
+    line-height:1.42;
+    font-size:10.6pt;
+  }
+  .page{
+    max-width:210mm;
+    min-height:297mm;
+    margin:18px auto;
+    padding:20mm 18mm;
+    background:var(--bg);
+    box-shadow:0 2px 14px rgba(0,0,0,.12);
+  }
+  /* Header */
+  header{ border-bottom:2.5px solid var(--accent); padding-bottom:11px; margin-bottom:14px; }
+  h1{ font-size:24pt; font-weight:700; color:var(--accent); letter-spacing:.3px; line-height:1.1; }
+  .role{ font-size:11.5pt; color:var(--ink); font-weight:600; margin-top:3px; }
+  .contact{ font-size:9.4pt; color:var(--muted); margin-top:8px; }
+  .contact a{ color:var(--muted); text-decoration:none; }
+  .contact span{ white-space:nowrap; }
+  .sep{ color:var(--rule); margin:0 7px; }
+  /* Sections */
+  section{ margin-top:15px; }
+  h2{
+    font-size:10.5pt; font-weight:700; color:var(--accent);
+    text-transform:uppercase; letter-spacing:1.2px;
+    border-bottom:1px solid var(--rule); padding-bottom:3px; margin-bottom:8px;
+  }
+  p.summary{ color:var(--ink); text-align:justify; }
+  /* Skills grid */
+  .skills{ display:grid; grid-template-columns:155px 1fr; row-gap:5px; column-gap:10px; }
+  .skills dt{ font-weight:600; color:var(--ink); }
+  .skills dd{ color:var(--muted); }
+  /* Projects */
+  .proj{ margin-bottom:11px; }
+  .proj:last-child{ margin-bottom:0; }
+  .proj-head{ display:flex; justify-content:space-between; align-items:baseline; gap:10px; }
+  .proj-title{ font-weight:700; color:var(--ink); font-size:10.8pt; }
+  .proj-link{ font-size:8.8pt; color:var(--accent); text-decoration:none; white-space:nowrap; }
+  .proj-tag{ font-size:9pt; color:var(--muted); font-style:italic; margin:1px 0 4px; }
+  ul{ list-style:none; padding-left:0; }
+  ul li{ position:relative; padding-left:14px; margin-bottom:2.5px; color:var(--ink); }
+  ul li::before{ content:"▸"; position:absolute; left:0; color:var(--accent); font-size:8pt; top:1.5px; }
+  .stack{ font-size:8.8pt; color:var(--muted); margin-top:3px; padding-left:14px; }
+  /* Experience / Education */
+  .entry{ margin-bottom:10px; }
+  .entry:last-child{ margin-bottom:0; }
+  .entry-head{ display:flex; justify-content:space-between; align-items:baseline; gap:10px; }
+  .entry-role{ font-weight:700; color:var(--ink); }
+  .entry-org{ color:var(--muted); }
+  .entry-date{ font-size:9pt; color:var(--muted); white-space:nowrap; }
+  .note{ font-size:9pt; color:var(--muted); margin-top:2px; }
+  @media print{
+    body{ background:#fff; font-size:10.3pt; }
+    .page{ margin:0; box-shadow:none; max-width:none; min-height:auto; padding:14mm 15mm; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header>
+    <h1>António Manuel Francisco Marques</h1>
+    <div class="role">Controlling &amp; FP&amp;A · Análise Financeira · Finanças + Python</div>
+    <div class="contact">
+      <span><a href="mailto:amfranciscomarques@gmail.com">amfranciscomarques@gmail.com</a></span>
+      <span class="sep">|</span>
+      <span>+351 914 203 997</span>
+      <span class="sep">|</span>
+      <span>Aveiro, Portugal</span>
+      <span class="sep">|</span>
+      <span><a href="https://linkedin.com/in/antoniomfm">linkedin.com/in/antoniomfm</a></span>
+      <span class="sep">|</span>
+      <span><a href="https://github.com/amfranciscomarques-dot">github.com/amfranciscomarques-dot</a></span>
+    </div>
+  </header>
+
+  <section>
+    <h2>Perfil</h2>
+    <p class="summary">
+      Finalista de Finanças (ISCA&#8209;UA) orientado para <strong>controlo de gestão e FP&amp;A</strong>, com um
+      diferencial raro: além da base financeira, <strong>construo as próprias ferramentas</strong>. Desenvolvi um modelo
+      de consolidação financeira multi&#8209;entidade que aplica as <strong>regras fiscais portuguesas reais</strong>
+      (IRC, derrama, tributação autónoma) e faz investment appraisal (NPV/IRR), validado contra demonstrações reais de um
+      grupo empresarial. Trabalhador&#8209;estudante há vários anos — autonomia elevada, pensamento analítico e sistémico,
+      e atenção ao detalhe vinda do controlo de qualidade industrial. Procuro uma função em controlo de gestão /
+      análise financeira, idealmente <strong>remota ou híbrida</strong>.
+    </p>
+  </section>
+
+  <section>
+    <h2>Competências</h2>
+    <dl class="skills">
+      <dt>Finanças &amp; Controlling</dt>
+      <dd>Controlo de gestão · consolidação multi&#8209;entidade · análise financeira · contabilidade de custos · orçamentação · análise custo&#8209;benefício · NPV / IRR · fiscalidade empresarial PT (IRC) · reporting</dd>
+      <dt>Ferramentas &amp; Dados</dt>
+      <dd>Excel avançado (tabelas dinâmicas, modelação) · Power BI · Python (pandas, numpy) · SQL / SQLite</dd>
+      <dt>Desenvolvimento</dt>
+      <dd>FastAPI · Next.js / TypeScript · Git · testes automatizados (pytest) · noções de IA aplicada (workflows agênticos / LLM)</dd>
+      <dt>Idiomas</dt>
+      <dd>Português (nativo) · Inglês (C1)</dd>
+      <dt>Transversais</dt>
+      <dd>Autonomia · rigor analítico · resiliência sob pressão · orientação para a eficiência</dd>
+    </dl>
+  </section>
+
+  <section>
+    <h2>Projetos em Destaque</h2>
+
+    <div class="proj">
+      <div class="proj-head">
+        <span class="proj-title">Modelo de Consolidação Financeira Multi&#8209;entidade</span>
+        <a class="proj-link" href="https://github.com/amfranciscomarques-dot/finance-global-model">github.com/.../finance-global-model</a>
+      </div>
+      <div class="proj-tag">Aplicação full&#8209;stack de consolidação e reporting de grupo</div>
+      <ul>
+        <li>Motor de consolidação: balancetes → demonstrações por entidade → eliminações intragrupo → demonstrações consolidadas do grupo.</li>
+        <li>Cadeia fiscal portuguesa real: IRC, derrama municipal/estadual, tributação autónoma e benefícios (SIFIDE/RFAI).</li>
+        <li>Avaliação de investimentos (NPV, IRR, payback descontado) e conversão cambial com taxas de fecho (convenção BCE).</li>
+        <li>Validado contra as demonstrações reais de um grupo empresarial (figuras 2024), com testes de reconciliação.</li>
+      </ul>
+      <div class="stack">Next.js · TypeScript · Prisma / SQLite · funções financeiras puras testadas</div>
+    </div>
+
+    <div class="proj">
+      <div class="proj-head">
+        <span class="proj-title">Toolkit de Matemática Cambial &amp; Arbitragem (FX)</span>
+        <a class="proj-link" href="https://github.com/amfranciscomarques-dot/cross-rates">github.com/.../cross-rates</a>
+      </div>
+      <div class="proj-tag">Biblioteca quantitativa de FX validada contra manuais académicos</div>
+      <ul>
+        <li>Cross&#8209;rates com microestrutura bid/ask completa e forwards por paridade de taxas de juro (CIP) com convenções de contagem de dias (Act/360, Act/365).</li>
+        <li>Deteção de arbitragem triangular e geográfica como ciclos num grafo cambial; análise de cobertura (hedging) forward vs money&#8209;market.</li>
+        <li>Núcleo financeiro em precisão decimal, 100% type&#8209;checked (mypy &#8209;&#8209;strict) e testado contra exercícios resolvidos de Madura, Shapiro e Eun &amp; Resnick.</li>
+      </ul>
+      <div class="stack">Python · Decimal · pytest · mypy --strict</div>
+    </div>
+
+    <p class="note">Outros projetos (pricing de opções, fixed income/ALM, statistical arbitrage, workflows de IA) disponíveis no GitHub.</p>
+  </section>
+
+  <section>
+    <h2>Experiência Profissional</h2>
+
+    <div class="entry">
+      <div class="entry-head">
+        <span><span class="entry-role">Técnico de Robótica e Operações Industriais</span> · <span class="entry-org">Polinter · Grupo Polisport</span></span>
+        <span class="entry-date">2024 – 2025</span>
+      </div>
+      <ul>
+        <li>Otimização de processos produtivos com foco na redução de falhas e tempos de paragem — protegendo as margens operacionais.</li>
+        <li>Diagnóstico e resolução de problemas técnicos em linha de produção; ponte entre equipas técnicas e a gestão.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <span><span class="entry-role">Operador de Controlo de Qualidade</span> · <span class="entry-org">Polinter · Grupo Polisport</span></span>
+        <span class="entry-date">2022 – 2024</span>
+      </div>
+      <ul>
+        <li>Auditorias de qualidade para clientes automóveis (KTM, Husqvarna, GASGAS); identificação de causas&#8209;raiz de defeitos.</li>
+        <li>Redução de desperdício de material e reporting de dados de produção usados em otimização e controlo de custos.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <span><span class="entry-role">Staff de Restauração (Outsourcing)</span> · <span class="entry-org">OXALÁ</span></span>
+        <span class="entry-date">2018 – 2022</span>
+      </div>
+      <ul>
+        <li>Atendimento e gestão de pedidos em ambiente de alta pressão; coordenação de equipa e resiliência ao stress.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Educação</h2>
+
+    <div class="entry">
+      <div class="entry-head">
+        <span><span class="entry-role">Licenciatura em Finanças</span> (Pós&#8209;Laboral) · <span class="entry-org">ISCA – Universidade de Aveiro</span></span>
+        <span class="entry-date">2022 – 2027</span>
+      </div>
+      <div class="note">Foco em controlo de gestão, análise financeira e contabilidade de custos. Trabalhador&#8209;estudante autofinanciado. Transição consciente de Eng.ª Eletrónica e de Sistemas (UA) para Finanças. Conclusão prevista: janeiro de 2027.</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <span><span class="entry-role">12.º Ano — Ciências e Tecnologias</span> · <span class="entry-org">Agr. de Escolas do Búzio, Vale de Cambra</span></span>
+        <span class="entry-date">2013 – 2014</span>
+      </div>
+      <div class="note">Média final: 15 valores (Inglês 17, Física 17).</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Outras Informações</h2>
+    <ul>
+      <li>Carta de condução Categoria B (viatura própria).</li>
+      <li>Portfólio técnico: github.com/amfranciscomarques-dot</li>
+    </ul>
+  </section>
+
+</div>
+</body>
+</html>
